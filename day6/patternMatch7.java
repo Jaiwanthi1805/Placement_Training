@@ -9,7 +9,7 @@ public class Main {
         System.out.print("Enter a Email: ");
         String str = sc.nextLine();
 
-        Pattern p = Pattern.compile("[a-zA-Z0-9.%_+]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}");
+        Pattern p = Pattern.compile("^[a-zA-Z0-9.%_+]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
         Matcher m = p.matcher(str);
 
         if(m.matches()){
