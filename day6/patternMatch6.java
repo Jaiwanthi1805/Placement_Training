@@ -9,7 +9,7 @@ public class Main {
         System.out.print("Enter a Number: ");
         String str = sc.nextLine();
 
-        Pattern p = Pattern.compile("[0-9]{10}");
+        Pattern p = Pattern.compile("^[6-9][0-9]{9}$");
         Matcher m = p.matcher(str);
 
         if(m.matches()){

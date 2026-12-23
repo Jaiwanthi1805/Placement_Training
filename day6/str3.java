@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class findUniqueChar {
+public class Avoid_Duplicate_find_UniqueChar {
 
     public static void main(String[] args) {
 
